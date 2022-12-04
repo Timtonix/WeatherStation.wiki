@@ -69,3 +69,4 @@ while True:
 
 
 ### Documentation des GPIO
+![NodeMCUv3 0-pinout](https://user-images.githubusercontent.com/71769881/205507591-d9965c70-caa0-473c-bccc-335e89334ad5.jpg)
