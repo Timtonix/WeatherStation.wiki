@@ -1,4 +1,4 @@
-> [!DOCUMENTATION]
+> *DOCUMENTATION*
 > - Micropython sur NODEMCU : https://docs.micropython.org/en/latest/esp8266/tutorial/intro.html
 > - Tutoriel pour installer micropython sur le **nodemcu** avec Thonny : https://www.youtube.com/watch?v=fmgQ8Dcg9uM
 > - Extension* PyCharm* : https://zestedesavoir.com/billets/3703/configurer-pycharm-pour-micropython-sous-linux/
@@ -7,7 +7,7 @@
 
 
 
-## Utilisation
+## Setup
 Le NODEMCU est compatible avec Micropython, ce qui est beaucoup mieux qu'avec le langage Arduino de base.
 
 ### Sur LINUX
